@@ -1,0 +1,57 @@
+{
+    "name": "-calculator5223",
+    "version": "1.0.2",
+    "description": "A simple calculator with typescript, Node.js and Inquirer",
+    "main": "Index.js",
+    "type": "module",
+    "bin": {
+        "-calculator5223": "Index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": {
+        "name": "Malik"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.20"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "-calculator5223@1.0.2",
+    "gitHead": "6a9022c8cf8132b1d924f0cd27f7a994f20f2eb3",
+    "_nodeVersion": "22.0.0",
+    "_npmVersion": "10.5.1",
+    "dist": {
+        "integrity": "sha512-MLmjeKMT2P/LYt+bQRu7UbbwSKuq9RdOHuU/KriNT5xmhcgcWTracHPPn8xNwZroPqVHPbAKe/LpWeJxA1E5BA==",
+        "shasum": "7c6b43018998d9ce08956434dc21a9a0390d14d1",
+        "tarball": "https://registry.npmjs.org/-calculator5223/-/-calculator5223-1.0.2.tgz",
+        "fileCount": 5,
+        "unpackedSize": 14731,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHAKpi++5ThQl0QA6ALvY1om1ZKyNY+lfBQpMDkJ/4CpAiAX3d1oXejrIYT71Zu/45ijPLZIqvPBZHgtLs4BL6CHZA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "malik52923",
+        "email": "malikjawadamin32@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "malik52923",
+            "email": "malikjawadamin32@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-calculator5223_1.0.2_1714928626590_0.8195550045956776"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,55 @@
+{
+    "name": "-fbano1-calculator",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "-fbano1-calculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": {
+        "name": "Farida"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "-fbano1-calculator@1.0.0",
+    "_nodeVersion": "20.12.0",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-iZbR1UD3FM5QzcBFEWD71yZHaLBQMaGvIkS/Hf2px2oDT6AxIuJQ3/ZvnTs2e2hVKKaae08dVY5VJtW8XM1tsw==",
+        "shasum": "98123942e61e2b73ce04f8fb00dc4b4890a8ffb4",
+        "tarball": "https://registry.npmjs.org/-fbano1-calculator/-/-fbano1-calculator-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14439,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCID2OBzblhst/IH5L9ZEZMdJtjsDL/L/nby7zlW7Hi8MtAiAyo7bmSAbT81MpVXFOIzlGKAIGkxMD2eQtt2HfUTmDeg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "fari32086",
+        "email": "bano32086@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "fari32086",
+            "email": "bano32086@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-fbano1-calculator_1.0.0_1712073688430_0.7214136016513626"
+    },
+    "_hasShrinkwrap": false
+}
